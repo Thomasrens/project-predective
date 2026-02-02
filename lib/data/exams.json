@@ -1,0 +1,344 @@
+{
+  "exams": [
+    {
+      "id": "ssc-cgl-2026",
+      "name": "SSC CGL 2026",
+      "category": "SSC",
+      "notificationDate": "2026-01-15",
+      "applyLastDate": "2026-02-28",
+      "examDate": "2026-05-15",
+      "status": "Open",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "18-32 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["General Intelligence & Reasoning", "General Awareness", "Quantitative Aptitude", "English Comprehension"],
+      "examPattern": {
+        "tier1": "Computer Based Test - 200 marks - 60 minutes",
+        "tier2": "Computer Based Test - 800 marks - 2 hours 30 minutes",
+        "tier3": "Descriptive Paper - 100 marks - 60 minutes"
+      },
+      "officialLink": "https://ssc.nic.in",
+      "resultLink": "https://ssc.nic.in/result"
+    },
+    {
+      "id": "ssc-chsl-2026",
+      "name": "SSC CHSL 2026",
+      "category": "SSC",
+      "notificationDate": "2026-02-01",
+      "applyLastDate": "2026-03-15",
+      "examDate": "2026-06-20",
+      "status": "Open",
+      "eligibility": {
+        "qualification": "12th",
+        "ageLimit": "18-27 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["General Intelligence", "English Language", "Quantitative Aptitude", "General Awareness"],
+      "examPattern": {
+        "tier1": "Computer Based Test - 200 marks - 60 minutes",
+        "tier2": "Descriptive Paper - 100 marks - 60 minutes"
+      },
+      "officialLink": "https://ssc.nic.in",
+      "resultLink": "https://ssc.nic.in/result"
+    },
+    {
+      "id": "upsc-cse-2026",
+      "name": "UPSC Civil Services 2026",
+      "category": "UPSC",
+      "notificationDate": "2026-01-10",
+      "applyLastDate": "2026-02-10",
+      "examDate": "2026-05-26",
+      "status": "Open",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "21-32 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["Current Affairs", "Indian Polity", "History", "Geography", "Economics", "Science & Technology", "Environment"],
+      "examPattern": {
+        "prelims": "2 Papers - 400 marks - Objective",
+        "mains": "9 Papers - 1750 marks - Descriptive",
+        "interview": "275 marks - Personality Test"
+      },
+      "officialLink": "https://upsc.gov.in",
+      "resultLink": "https://upsc.gov.in/results"
+    },
+    {
+      "id": "upsc-nda-2026",
+      "name": "UPSC NDA & NA 2026",
+      "category": "UPSC",
+      "notificationDate": "2025-12-20",
+      "applyLastDate": "2026-01-20",
+      "examDate": "2026-04-14",
+      "status": "Closed",
+      "eligibility": {
+        "qualification": "12th",
+        "ageLimit": "16.5-19.5 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["Mathematics", "General Ability Test", "English", "Physics", "Chemistry", "General Science"],
+      "examPattern": {
+        "written": "Mathematics (300) + GAT (600) = 900 marks",
+        "ssb": "SSB Interview - 900 marks"
+      },
+      "officialLink": "https://upsc.gov.in",
+      "resultLink": "https://upsc.gov.in/results"
+    },
+    {
+      "id": "ibps-po-2026",
+      "name": "IBPS PO 2026",
+      "category": "Banking",
+      "notificationDate": "2026-03-01",
+      "applyLastDate": "2026-04-01",
+      "examDate": "2026-10-15",
+      "status": "Upcoming",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "20-30 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["English Language", "Quantitative Aptitude", "Reasoning Ability", "Computer Aptitude", "General/Economy/Banking Awareness"],
+      "examPattern": {
+        "prelims": "100 marks - 60 minutes - Online",
+        "mains": "200 marks - 180 minutes - Online",
+        "interview": "100 marks - Personal Interview"
+      },
+      "officialLink": "https://ibps.in",
+      "resultLink": "https://ibps.in/result"
+    },
+    {
+      "id": "sbi-clerk-2026",
+      "name": "SBI Clerk 2026",
+      "category": "Banking",
+      "notificationDate": "2026-01-25",
+      "applyLastDate": "2026-02-20",
+      "examDate": "2026-03-25",
+      "status": "Open",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "20-28 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["English Language", "Numerical Ability", "Reasoning Ability"],
+      "examPattern": {
+        "prelims": "100 marks - 60 minutes",
+        "mains": "190 marks - 160 minutes"
+      },
+      "officialLink": "https://sbi.co.in/careers",
+      "resultLink": "https://sbi.co.in/careers/results"
+    },
+    {
+      "id": "rrb-ntpc-2026",
+      "name": "RRB NTPC 2026",
+      "category": "Railway",
+      "notificationDate": "2026-02-15",
+      "applyLastDate": "2026-03-30",
+      "examDate": "2026-07-10",
+      "status": "Open",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "18-33 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["General Awareness", "Mathematics", "General Intelligence and Reasoning"],
+      "examPattern": {
+        "cbt1": "100 marks - 90 minutes - Screening",
+        "cbt2": "120 marks - 90 minutes - Merit",
+        "typing": "Skill Test for certain posts"
+      },
+      "officialLink": "https://rrbcdg.gov.in",
+      "resultLink": "https://rrbcdg.gov.in/result"
+    },
+    {
+      "id": "rrb-group-d-2026",
+      "name": "RRB Group D 2026",
+      "category": "Railway",
+      "notificationDate": "2026-03-10",
+      "applyLastDate": "2026-04-15",
+      "examDate": "2026-08-20",
+      "status": "Upcoming",
+      "eligibility": {
+        "qualification": "10th",
+        "ageLimit": "18-33 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["Mathematics", "General Intelligence & Reasoning", "General Science", "General Awareness"],
+      "examPattern": {
+        "cbt": "100 marks - 90 minutes",
+        "pet": "Physical Efficiency Test"
+      },
+      "officialLink": "https://rrbcdg.gov.in",
+      "resultLink": "https://rrbcdg.gov.in/result"
+    },
+    {
+      "id": "cds-2026",
+      "name": "CDS Examination 2026",
+      "category": "Defence",
+      "notificationDate": "2025-12-15",
+      "applyLastDate": "2026-01-10",
+      "examDate": "2026-04-07",
+      "status": "Closed",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "19-25 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["English", "General Knowledge", "Elementary Mathematics"],
+      "examPattern": {
+        "written": "IMA/INA/AFA: 300 marks, OTA: 200 marks",
+        "ssb": "SSB Interview"
+      },
+      "officialLink": "https://upsc.gov.in",
+      "resultLink": "https://upsc.gov.in/results"
+    },
+    {
+      "id": "afcat-2026",
+      "name": "AFCAT 2026",
+      "category": "Defence",
+      "notificationDate": "2026-01-05",
+      "applyLastDate": "2026-02-05",
+      "examDate": "2026-04-20",
+      "status": "Open",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "20-24 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["General Awareness", "Verbal Ability", "Numerical Ability", "Reasoning and Military Aptitude"],
+      "examPattern": {
+        "written": "300 marks - 2 hours",
+        "afsb": "AFSB Interview and Tests"
+      },
+      "officialLink": "https://afcat.cdac.in",
+      "resultLink": "https://afcat.cdac.in/result"
+    },
+    {
+      "id": "uppsc-pcs-2026",
+      "name": "UPPSC PCS 2026",
+      "category": "State PSC",
+      "notificationDate": "2026-02-20",
+      "applyLastDate": "2026-03-25",
+      "examDate": "2026-06-15",
+      "status": "Upcoming",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "21-40 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["General Studies", "CSAT", "Optional Subject", "Essay", "General Hindi"],
+      "examPattern": {
+        "prelims": "2 Papers - 400 marks - Objective",
+        "mains": "8 Papers - Descriptive",
+        "interview": "100 marks"
+      },
+      "officialLink": "https://uppsc.up.nic.in",
+      "resultLink": "https://uppsc.up.nic.in/result"
+    },
+    {
+      "id": "mpsc-2026",
+      "name": "MPSC State Services 2026",
+      "category": "State PSC",
+      "notificationDate": "2026-01-30",
+      "applyLastDate": "2026-02-28",
+      "examDate": "2026-05-10",
+      "status": "Open",
+      "eligibility": {
+        "qualification": "Graduation",
+        "ageLimit": "19-38 years",
+        "nationality": "Indian Citizen"
+      },
+      "syllabus": ["Maharashtra GK", "General Studies", "CSAT", "Optional Subject"],
+      "examPattern": {
+        "prelims": "2 Papers - 400 marks",
+        "mains": "6 Papers - Descriptive",
+        "interview": "100 marks"
+      },
+      "officialLink": "https://mpsc.gov.in",
+      "resultLink": "https://mpsc.gov.in/result"
+    }
+  ],
+  "studyMaterials": [
+    {
+      "id": 1,
+      "title": "Unacademy",
+      "type": "YouTube",
+      "category": "All Exams",
+      "link": "https://youtube.com/@unacademy",
+      "description": "Free video lectures for all competitive exams"
+    },
+    {
+      "id": 2,
+      "title": "Study IQ Education",
+      "type": "YouTube",
+      "category": "UPSC",
+      "link": "https://youtube.com/@studyiqeducation",
+      "description": "Current affairs and UPSC preparation"
+    },
+    {
+      "id": 3,
+      "title": "Adda247",
+      "type": "Portal",
+      "category": "Banking",
+      "link": "https://adda247.com",
+      "description": "Banking & SSC exam preparation portal"
+    },
+    {
+      "id": 4,
+      "title": "Gradeup (BYJU'S Exam Prep)",
+      "type": "Portal",
+      "category": "All Exams",
+      "link": "https://byjusexamprep.com",
+      "description": "Comprehensive exam preparation platform"
+    },
+    {
+      "id": 5,
+      "title": "NCERT Books PDF",
+      "type": "PDF",
+      "category": "UPSC",
+      "link": "https://ncert.nic.in",
+      "description": "Free NCERT textbooks for foundation"
+    },
+    {
+      "id": 6,
+      "title": "SSC Official Previous Papers",
+      "type": "PDF",
+      "category": "SSC",
+      "link": "https://ssc.nic.in",
+      "description": "Official previous year question papers"
+    },
+    {
+      "id": 7,
+      "title": "Testbook",
+      "type": "Portal",
+      "category": "All Exams",
+      "link": "https://testbook.com",
+      "description": "Mock tests and study material"
+    },
+    {
+      "id": 8,
+      "title": "Wifistudy",
+      "type": "YouTube",
+      "category": "Railway",
+      "link": "https://youtube.com/@wifistudy",
+      "description": "Railway and SSC exam preparation"
+    },
+    {
+      "id": 9,
+      "title": "Defence Adda",
+      "type": "Portal",
+      "category": "Defence",
+      "link": "https://defenceadda.com",
+      "description": "Defence exam preparation and current affairs"
+    },
+    {
+      "id": 10,
+      "title": "PW (Physics Wallah)",
+      "type": "YouTube",
+      "category": "All Exams",
+      "link": "https://youtube.com/@physicswallah",
+      "description": "Free educational content for various exams"
+    }
+  ]
+}
